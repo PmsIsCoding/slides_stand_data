@@ -1,0 +1,6 @@
+{
+  "name": "SkAI Community",
+  "description": "Une application interactive et épurée pour un stand de vulgarisation scientifique sur les données et l'intelligence artificielle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
